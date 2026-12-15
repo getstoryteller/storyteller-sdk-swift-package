@@ -21,8 +21,8 @@ let package = Package(
     ],
     targets: [
       .binaryTarget(name: "StorytellerSDK",
-                    url: "https://feeds.usestoryteller.com/sdk-ios/xcframeworks/11.10.1/StorytellerSDK.zip",
-                    checksum: "8b80141e114057c65bc94acb594bd320ca9df0ab82b0f1a1a75cfcfa0f55aed8"),
+                    url: "https://feeds.usestoryteller.com/sdk-ios/xcframeworks/11.10.1-alpha.1/StorytellerSDK.zip",
+                    checksum: "ee9dd02cea86fe31578aceac1ecebe919e5d92295af4e68958376bb5f3bbebcd"),
       .target(
         name: "StorytellerSDKDependencies",
         dependencies: [
